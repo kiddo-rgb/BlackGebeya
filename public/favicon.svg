@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="TekurGebeya">
+  <rect width="32" height="32" rx="7" fill="#0f1419"/>
+  <circle cx="16" cy="16.6" r="11.2" fill="none" stroke="#00d4aa" stroke-width="1.85"/>
+  <circle cx="16" cy="16.6" r="9.15" fill="#ffd700"/>
+  <!-- Stylized Birr: a heavy B whose two bars are the currency strokes. -->
+  <path fill="#0f1419" d="M11.55 10.15h2.55v12.9h-2.55z"/>
+  <path fill="#0f1419" d="M13.7 10.15h3.15a3.35 3.35 0 0 1 0 6.7H13.7z"/>
+  <path fill="#0f1419" d="M13.7 16.25h3.55a3.4 3.4 0 0 1 0 6.8H13.7z"/>
+  <path fill="#ffd700" d="M15.55 11.85h1.15a1.65 1.65 0 0 1 0 3.3h-1.15z"/>
+  <path fill="#ffd700" d="M15.55 17.85h1.45a1.7 1.7 0 0 1 0 3.4h-1.45z"/>
+</svg>
